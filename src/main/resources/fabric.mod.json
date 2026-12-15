@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fakedonutstats",
+  "version": "${version}",
+  "name": "Fake DonutSMP Stats",
+  "description": "Simulation locale de statistiques, classements et paiements fictifs. Client uniquement, ne modifie aucune donnee serveur.",
+  "authors": ["Toi"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.fakedonut.stats.FakeStatsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
